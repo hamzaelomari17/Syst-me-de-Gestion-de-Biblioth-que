@@ -252,7 +252,7 @@ public class Main {
         }
 
         // ========================================================================
-        // 9. SCÉNARIO 7: RETOURS NORMAUX
+        // 9. SCENARIO 7: RETOURS NORMAUX
         // ========================================================================
         System.out.println("\n\n═══════════════════════════════════════════════════════════");
         System.out.println("9. SCÉNARIO 7: RETOURS NORMAUX");
